@@ -35,7 +35,7 @@ Ce projet utilise une architecture **hybride GAN + LSTM** pour prédire le cours
 - Comparer les approches GAN vs LSTM
 
 ### Contexte
-Ce projet a été développé dans le cadre d'un stage chez Orange, appliquant les concepts d'IA générative aux données financières, similaires à ceux utilisés pour les données réseau 5G/6G. Il démontre comment les techniques de génération de données synthétiques peuvent être transposées du domaine des télécommunications à la finance.
+Ce projet a été développé en appliquant les concepts d'IA générative aux données financières, similaires à ceux utilisés pour les données réseau 5G/6G. Il démontre comment les techniques de génération de données synthétiques peuvent être transposées du domaine des télécommunications à la finance.
 
 ---
 
@@ -160,9 +160,8 @@ Le traitement des données suit un pipeline précis :
 - ✅ Sauvegarde des scalers au format PKL
 
 
-======================================================================
 PROJET STARBUCKS 2029 - GAN + LSTM
-======================================================================
+
 
 ÉTAPE 1: Récupération des données
 --------------------------------------------------
@@ -210,9 +209,9 @@ GAN: Modèle combiné construit
 ✅ Prédiction 2029 sauvegardée
 ✅ Tableau comparatif sauvegardé
 
-======================================================================
+
 RÉSULTATS - PRÉDICTION STARBUCKS 2029
-======================================================================
+
 
 Prix de départ (janv 2029): $112.45
 Prix final (déc 2029): $134.78
